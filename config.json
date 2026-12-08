@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "openfga/action-openfga-deploy",
+    "synced_tag": "v0.1.2",
+    "synced_commit": "adfe9bac2a677dd74f7e9c7748bb6717de818b01",
+    "archived": false
+  }
+}
